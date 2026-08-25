@@ -1,0 +1,101 @@
+KONU: Git
+
+TANIM
+
+Git, yazılım projelerinde kaynak kodlarının sürüm kontrolünü sağlayan dağıtık (Distributed) bir versiyon kontrol sistemidir.
+
+Git; proje dosyalarındaki değişiklikleri takip etmek, ekip çalışmasını kolaylaştırmak ve eski sürümlere geri dönebilmeyi sağlamak amacıyla kullanılır.
+
+Yazılım geliştirme süreçlerinde en yaygın kullanılan sürüm kontrol sistemlerinden biridir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Repository (Repo), Git ile takip edilen proje klasörüdür.
+
+Commit, yapılan değişikliklerin kaydedilmiş bir sürümüdür.
+
+Branch, ana projeden bağımsız geliştirme yapılmasını sağlayan çalışma dalıdır.
+
+Merge, farklı branch'lerde yapılan değişiklikleri birleştirir.
+
+Clone, uzak bir repository'nin bilgisayara kopyalanmasını sağlar.
+
+Pull, uzak repository'deki güncel değişiklikleri bilgisayara indirir.
+
+Push, yerel değişiklikleri uzak repository'ye gönderir.
+
+Fetch, uzak repository'deki değişiklikleri indirir ancak mevcut projeye uygulamaz.
+
+Git Ignore (.gitignore), takip edilmemesi gereken dosyaları belirtmek için kullanılır.
+
+Conflict (Çakışma), aynı dosyada farklı değişiklikler yapıldığında oluşabilir.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Yazılım geliştirme
+
+Ekip çalışması
+
+Versiyon kontrolü
+
+Kod yedekleme
+
+Açık kaynak projeleri
+
+CI/CD süreçleri
+
+Proje yönetimi
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Ön Uç Geliştiricisi (Frontend Developer)
+
+• Tam Yığın Geliştiricisi (Full Stack Developer)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+• Veri Bilimci (Data Scientist)
+
+• Bulut Mühendisi (Cloud Engineer)
+
+• DevOps Mühendisi (DevOps Engineer)
+
+• Mobil Uygulama Geliştiricisi (Mobile Developer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+GitHub
+
+GitLab
+
+Docker
+
+Python
+
+REST API
+
+Azure AI Foundry
+
+CI/CD
+
+Visual Studio Code
+
+--------------------------------------------------
+
+NOTLAR
+
+Git, modern yazılım geliştirme süreçlerinde temel araçlardan biri olarak kabul edilir.
+
+Git bilgisi bireysel projelerde olduğu kadar ekip çalışmalarında da önemli bir avantaj sağlar.

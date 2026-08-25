@@ -1,0 +1,91 @@
+KONU: Power BI
+
+TANIM
+
+Power BI, Microsoft tarafından geliştirilen bir iş zekâsı (Business Intelligence - BI) ve veri görselleştirme platformudur.
+
+Power BI; farklı veri kaynaklarından veri toplamak, verileri analiz etmek, etkileşimli raporlar oluşturmak ve gösterge panoları (Dashboard) hazırlamak için kullanılır.
+
+Veri analizi ve iş kararlarını desteklemek amacıyla en yaygın kullanılan BI araçlarından biridir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Power BI Desktop, rapor geliştirmek için kullanılan masaüstü uygulamasıdır.
+
+Power BI Service, raporların çevrimiçi paylaşılmasını ve yönetilmesini sağlayan bulut platformudur.
+
+Dataset, raporlarda kullanılan veri kümesini ifade eder.
+
+Data Model, tablolar arasındaki ilişkilerin oluşturulduğu veri modelidir.
+
+Visualization, verilerin grafik, tablo ve kart gibi görsellerle sunulmasını sağlar.
+
+Dashboard, birden fazla raporun özet olarak görüntülendiği gösterge panelidir.
+
+Report, analizlerin ve görselleştirmelerin yer aldığı çalışma alanıdır.
+
+DAX (Data Analysis Expressions), hesaplamalar ve ölçüler oluşturmak için kullanılan formül dilidir.
+
+Power Query, verileri temizlemek, dönüştürmek ve hazırlamak için kullanılan ETL aracıdır.
+
+Refresh (Veri Yenileme), veri kaynaklarından en güncel bilgilerin alınmasını sağlar.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+İş zekâsı
+
+Veri analizi
+
+Performans raporlama
+
+Finansal analiz
+
+Satış analizi
+
+Operasyonel raporlama
+
+Yönetim gösterge panoları
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• İş Analisti (Business Analyst)
+
+• Veri Analisti (Data Analyst)
+
+• Veri Bilimci (Data Scientist)
+
+• İş Zekâsı Geliştiricisi (BI Developer)
+
+• Finansal Analist (Financial Analyst)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Excel
+
+SQL
+
+Python
+
+Azure AI Foundry
+
+Power Query
+
+DAX
+
+Microsoft Excel
+
+--------------------------------------------------
+
+NOTLAR
+
+Power BI, özellikle Business Analyst ve Data Analyst rollerinde en sık kullanılan araçlardan biridir.
+
+Power BI bilgisi; verileri anlamlandırma, raporlama ve yöneticilere karar desteği sunma süreçlerinde önemli avantaj sağlar.

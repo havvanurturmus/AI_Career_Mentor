@@ -1,0 +1,105 @@
+KONU: REST API
+
+TANIM
+
+REST API (Representational State Transfer Application Programming Interface), farklı yazılım sistemlerinin internet üzerinden birbiriyle veri alışverişi yapmasını sağlayan mimari bir yaklaşımdır.
+
+REST API, istemci (Client) ile sunucu (Server) arasında HTTP protokolü üzerinden iletişim kurulmasını sağlar.
+
+Web uygulamaları, mobil uygulamalar, bulut servisleri ve mikroservis mimarilerinde yaygın olarak kullanılmaktadır.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+REST, istemci ve sunucu arasında stateless (durumsuz) iletişim prensibini kullanır.
+
+HTTP protokolü REST API iletişiminde kullanılır.
+
+GET isteği veri okumak için kullanılır.
+
+POST isteği yeni veri oluşturmak için kullanılır.
+
+PUT isteği mevcut veriyi tamamen güncellemek için kullanılır.
+
+PATCH isteği mevcut verinin belirli alanlarını güncellemek için kullanılır.
+
+DELETE isteği veriyi silmek için kullanılır.
+
+JSON (JavaScript Object Notation), REST API'lerde en yaygın kullanılan veri formatıdır.
+
+API Endpoint, istemcinin erişebileceği belirli URL adresidir.
+
+HTTP Status Code, isteğin sonucunu gösterir. En yaygın kullanılan kodlar 200, 201, 400, 401, 403, 404 ve 500'dür.
+
+Authentication (Kimlik Doğrulama), API erişimini güvenli hale getirmek için kullanılır.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Web uygulamaları
+
+Mobil uygulamalar
+
+Backend servisleri
+
+Frontend ve Backend haberleşmesi
+
+Bulut servisleri
+
+Mikroservis mimarileri
+
+Harici servis entegrasyonları
+
+Yapay zeka servisleri
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Tam Yığın Geliştiricisi (Full Stack Developer)
+
+• Bulut Mühendisi (Cloud Engineer)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+• Mobil Uygulama Geliştiricisi (Mobile Developer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Python
+
+FastAPI
+
+Flask
+
+Docker
+
+Git
+
+SQL
+
+Azure AI Foundry
+
+Postman
+
+Swagger
+
+JSON
+
+HTTP
+
+--------------------------------------------------
+
+NOTLAR
+
+REST API bilgisi modern yazılım geliştirme süreçlerinde temel teknik becerilerden biri olarak kabul edilir.
+
+REST API geliştirme ve test süreçlerinde Postman ve Swagger gibi araçlar yaygın olarak kullanılmaktadır.

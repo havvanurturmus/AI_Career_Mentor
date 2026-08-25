@@ -1,0 +1,92 @@
+KONU: SQL
+
+TANIM
+
+SQL (Structured Query Language), ilişkisel veritabanlarını oluşturmak, yönetmek ve sorgulamak için kullanılan standart sorgu dilidir.
+
+SQL; verileri eklemek, güncellemek, silmek ve sorgulamak amacıyla kullanılır.
+
+İlişkisel veritabanlarıyla çalışmanın temel teknolojilerinden biridir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+SELECT komutu verileri okumak için kullanılır.
+
+INSERT komutu yeni kayıt eklemek için kullanılır.
+
+UPDATE komutu mevcut kayıtları günceller.
+
+DELETE komutu kayıt silmek için kullanılır.
+
+WHERE ifadesi sorguları filtrelemek için kullanılır.
+
+ORDER BY sonuçları sıralamak için kullanılır.
+
+GROUP BY verileri gruplamak için kullanılır.
+
+JOIN işlemleri birden fazla tabloyu ilişkilendirerek birlikte sorgulamayı sağlar.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Web uygulamalarında kullanıcı, ürün ve sipariş verilerinin yönetimi
+
+Veri analizi
+
+İş zekâsı uygulamaları
+
+Raporlama sistemleri
+
+Kurumsal veritabanı yönetimi
+
+--------------------------------------------------
+
+YAYGIN VERİTABANI SİSTEMLERİ
+
+MySQL
+
+PostgreSQL
+
+Microsoft SQL Server
+
+Oracle Database
+
+SQLite
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Veri Analisti (Data Analyst)
+
+• Veri Bilimci (Data Scientist)
+
+• Veritabanı Yöneticisi (Database Administrator)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Python
+
+Git
+
+Docker
+
+REST API
+
+FastAPI
+
+--------------------------------------------------
+
+NOTLAR
+
+SQL bilgisi veriyle çalışan birçok yazılım alanında temel becerilerden biridir.
+
+Verimli SQL sorguları uygulama performansını doğrudan etkileyebilir.

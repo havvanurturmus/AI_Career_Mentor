@@ -1,0 +1,96 @@
+KONU: Docker
+
+TANIM
+
+Docker, uygulamaların ve bağımlılıklarının container adı verilen izole çalışma ortamlarında çalıştırılmasını sağlayan açık kaynaklı bir konteyner platformudur.
+
+Docker, uygulamaların farklı işletim sistemlerinde aynı şekilde çalışmasını kolaylaştırır ve geliştirme ile dağıtım süreçlerini standart hale getirir.
+
+Modern yazılım geliştirme, bulut teknolojileri ve DevOps süreçlerinde yaygın olarak kullanılmaktadır.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Container, uygulamanın çalışması için gerekli tüm bileşenleri içeren izole çalışma ortamıdır.
+
+Image, container oluşturmak için kullanılan hazır şablondur.
+
+Dockerfile, Docker Image oluşturmak için kullanılan yapılandırma dosyasıdır.
+
+Docker Hub, Docker Image'larının paylaşıldığı merkezi depodur.
+
+Volume, container verilerinin kalıcı olarak saklanmasını sağlar.
+
+Network, container'ların birbirleriyle iletişim kurmasını sağlar.
+
+docker build komutu Docker Image oluşturmak için kullanılır.
+
+docker run komutu container başlatmak için kullanılır.
+
+docker ps komutu çalışan container'ları görüntüler.
+
+docker stop komutu çalışan container'ı durdurur.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Uygulama dağıtımı
+
+Mikroservis mimarileri
+
+Bulut uygulamaları
+
+CI/CD süreçleri
+
+Yazılım geliştirme ortamları
+
+Test ortamları
+
+Sunucu uygulamaları
+
+API servisleri
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Tam Yığın Geliştiricisi (Full Stack Developer)
+
+• Bulut Mühendisi (Cloud Engineer)
+
+• DevOps Mühendisi (DevOps Engineer)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Git
+
+Python
+
+REST API
+
+FastAPI
+
+Azure AI Foundry
+
+Kubernetes
+
+CI/CD
+
+Docker Compose
+
+--------------------------------------------------
+
+NOTLAR
+
+Docker, uygulamaların farklı ortamlarda tutarlı şekilde çalışmasını sağlayarak geliştirme ve dağıtım süreçlerini kolaylaştırır.
+
+Container teknolojisi, modern bulut tabanlı yazılım geliştirme süreçlerinde temel araçlardan biri olarak kabul edilir.

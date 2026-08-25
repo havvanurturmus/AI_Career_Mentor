@@ -1,0 +1,142 @@
+KONU: Bulut Mühendisi (Cloud Engineer)
+
+TANIM
+
+Bulut Mühendisi (Cloud Engineer), bulut bilişim (Cloud Computing) altyapılarını tasarlayan, yöneten, güvenliğini sağlayan ve ölçeklendiren uzmandır.
+
+Bulut tabanlı uygulamaların (Cloud Applications) kurulması, yönetilmesi, izlenmesi ve yüksek erişilebilirlik (High Availability) ile çalışmasını sağlar.
+
+Bulut Mühendisleri; teknoloji şirketleri, finans kuruluşları, e-ticaret firmaları, sağlık kuruluşları ve bulut hizmeti kullanan birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Bulut altyapıları (Cloud Infrastructure) tasarlamak
+
+• Sanal sunucuları (Virtual Machines) yönetmek
+
+• Bulut servislerini yapılandırmak
+
+• Uygulamaları bulut ortamına taşımak (Cloud Migration)
+
+• Sistem performansını izlemek ve iyileştirmek
+
+• Güvenlik (Security) politikalarını uygulamak
+
+• Yedekleme (Backup) ve felaket kurtarma (Disaster Recovery) süreçlerini yönetmek
+
+• CI/CD süreçlerini desteklemek
+
+• Docker containerlarını yönetmek
+
+• Yazılım ekipleriyle birlikte bulut çözümleri geliştirmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Cloud Computing
+
+• Microsoft Azure
+
+• Azure AI Foundry
+
+• Docker
+
+• Git
+
+• REST API
+
+• Python
+
+• SQL
+
+• Linux
+
+• Ağ Temelleri (Networking)
+
+• CI/CD
+
+• Problem Çözme (Problem Solving)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Microsoft Azure
+
+• Azure AI Foundry
+
+• Docker
+
+• Git
+
+• Python
+
+• REST API
+
+• SQL
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Bulut Altyapıları (Cloud Infrastructure)
+
+• Web Uygulamaları (Web Applications)
+
+• Yapay Zekâ Sistemleri (Artificial Intelligence Systems)
+
+• Veri Platformları (Data Platforms)
+
+• Kurumsal Yazılımlar (Enterprise Applications)
+
+• DevOps Süreçleri (DevOps)
+
+• Bulut Güvenliği (Cloud Security)
+
+--------------------------------------------------
+
+
+İLGİLİ MESLEKLER
+
+• Bulut Mühendisi Stajyeri (Cloud Engineer Intern)
+
+• Başlangıç Seviyesi Bulut Mühendisi (Junior Cloud Engineer)
+
+• Bulut Mühendisi (Cloud Engineer)
+
+• Kıdemli Bulut Mühendisi (Senior Cloud Engineer)
+
+• Bulut Mimarı (Cloud Architect)
+
+• DevOps Mühendisi (DevOps Engineer)
+
+• Altyapı Mimarı (Infrastructure Architect)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Microsoft Azure
+
+• Azure AI Foundry
+
+• Docker
+
+• Git
+
+• Python
+
+• REST API
+
+• SQL
+
+--------------------------------------------------
+
+NOTLAR
+
+Bulut Mühendisleri (Cloud Engineers), bulut platformlarını etkin kullanabilmeli, güvenlik (Security), ölçeklenebilirlik (Scalability) ve sistem performansı konularında bilgi sahibi olmalıdır.
+
+Microsoft Azure, Docker, Git ve bulut tabanlı uygulamalar üzerinde gerçek projeler geliştirmek, güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

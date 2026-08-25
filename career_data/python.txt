@@ -1,0 +1,103 @@
+KONU: Python
+
+TANIM
+
+Python, okunması kolay sözdizimine sahip, genel amaçlı ve yüksek seviyeli bir programlama dilidir.
+
+Python; web geliştirme, veri analizi, yapay zeka, makine öğrenmesi, otomasyon, bilimsel hesaplama ve masaüstü uygulamaları gibi birçok alanda kullanılmaktadır.
+
+Öğrenmesi kolay yapısı sayesinde hem yeni başlayanlar hem de profesyonel geliştiriciler tarafından yaygın olarak tercih edilmektedir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Python açık kaynaklı (Open Source) bir programlama dilidir.
+
+Python platform bağımsızdır ve Windows, Linux ile macOS işletim sistemlerinde çalışabilir.
+
+Python yorumlanan (Interpreted) bir programlama dilidir.
+
+Python projelerinde sanal ortam (Virtual Environment) kullanılması önerilir.
+
+Python paket yönetimi için pip kullanılır.
+
+Python modüler yapıyı destekler ve çok sayıda hazır kütüphane sunar.
+
+NumPy, Pandas, Scikit-learn, TensorFlow ve PyTorch Python ekosisteminde yaygın kullanılan kütüphanelerdendir.
+
+FastAPI ve Flask, Python ile REST API geliştirmek için kullanılan popüler frameworklerdir.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Web uygulamaları geliştirme
+
+Veri analizi
+
+Yapay zeka uygulamaları
+
+Makine öğrenmesi projeleri
+
+Derin öğrenme projeleri
+
+Otomasyon uygulamaları
+
+Bilimsel hesaplama
+
+Veri görselleştirme
+
+Masaüstü uygulamaları geliştirme
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Veri Analisti (Data Analyst)
+
+• Veri Bilimci (Data Scientist)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+• Otomasyon Geliştiricisi (Automation Developer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+SQL
+
+Git
+
+Docker
+
+REST API
+
+FastAPI
+
+Flask
+
+NumPy
+
+Pandas
+
+Scikit-learn
+
+TensorFlow
+
+PyTorch
+
+Azure AI Foundry
+
+--------------------------------------------------
+
+NOTLAR
+
+Python, yapay zeka ve veri bilimi alanlarında en yaygın kullanılan programlama dillerinden biridir.
+
+Python öğrenen geliştiricilerin düzenli proje geliştirerek ve güncel kütüphaneleri takip ederek pratik yapmaları önerilir.

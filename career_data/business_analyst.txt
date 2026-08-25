@@ -1,0 +1,150 @@
+KONU: İş Analisti (Business Analyst)
+
+TANIM
+
+İş Analisti (Business Analyst), işletmelerin ihtiyaçlarını analiz ederek iş birimleri ile yazılım ekipleri arasında iletişimi sağlayan uzmandır.
+
+İş süreçlerini (Business Processes) analiz eder, gereksinimleri (Requirements) belirler, yazılım çözümlerinin iş hedeflerine uygun geliştirilmesine katkı sağlar ve projelerin başarıyla ilerlemesini destekler.
+
+İş Analistleri; teknoloji şirketleri, bankalar, sigorta şirketleri, kamu kurumları, danışmanlık firmaları, sağlık kuruluşları ve birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• İş süreçlerini (Business Processes) analiz etmek
+
+• Gereksinim analizi (Requirement Analysis) yapmak
+
+• Paydaş (Stakeholder) ihtiyaçlarını belirlemek
+
+• İş gereksinimlerini (Business Requirements) dokümante etmek
+
+• Kullanıcı hikâyeleri (User Story) hazırlamak
+
+• Kullanım senaryoları (Use Case) oluşturmak
+
+• Yazılım ekipleri ile iş birimleri arasında iletişim kurmak
+
+• Süreç modelleme (Process Modeling) çalışmaları yapmak
+
+• Test senaryolarının (Test Scenario) hazırlanmasına destek olmak
+
+• Projelerin iş hedeflerine uygun ilerlemesini takip etmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• İş Analizi (Business Analysis)
+
+• Gereksinim Analizi (Requirement Analysis)
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• UML
+
+• BPMN
+
+• User Story Hazırlama
+
+• Use Case Oluşturma
+
+• Jira
+
+• Azure DevOps
+
+• Dokümantasyon Hazırlama (Documentation)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• Jira
+
+• Azure DevOps
+
+• UML
+
+• BPMN
+
+• Draw.io
+
+• Microsoft Visio
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Yazılım Projeleri (Software Projects)
+
+• Dijital Dönüşüm Projeleri (Digital Transformation)
+
+• Finans Teknolojileri (FinTech)
+
+• E-Ticaret Sistemleri (E-commerce Systems)
+
+• Kurumsal Yazılımlar (Enterprise Applications)
+
+• İş Zekâsı (Business Intelligence)
+
+• Veri Analizi Projeleri (Data Analysis Projects)
+
+--------------------------------------------------
+
+
+İLGİLİ MESLEKLER
+
+• İş Analisti Stajyeri (Business Analyst Intern)
+
+• Başlangıç Seviyesi İş Analisti (Junior Business Analyst)
+
+• İş Analisti (Business Analyst)
+
+• Kıdemli İş Analisti (Senior Business Analyst)
+
+• Sistem Analisti (System Analyst)
+
+• Ürün Analisti (Product Analyst)
+
+• Ürün Yöneticisi (Product Manager)
+
+• Proje Yöneticisi (Project Manager)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• Jira
+
+• Azure DevOps
+
+• UML
+
+• BPMN
+
+• REST API
+
+--------------------------------------------------
+
+NOTLAR
+
+İş Analistleri (Business Analysts), teknik ekip ile iş birimleri arasında etkili iletişim kurabilmeli ve iş ihtiyaçlarını doğru analiz edebilmelidir.
+
+SQL, Excel, Power BI ve süreç modelleme (Process Modeling) araçlarını etkin kullanabilmek, gerçek projelerde deneyim kazanmak ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

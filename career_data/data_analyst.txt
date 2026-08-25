@@ -1,0 +1,136 @@
+KONU: Veri Analisti (Data Analyst)
+
+TANIM
+
+Veri Analisti (Data Analyst), kurumların sahip olduğu verileri analiz ederek anlamlı bilgiler (Insights) üreten ve bu bilgiler doğrultusunda karar alma süreçlerini destekleyen uzmandır.
+
+Verileri toplar, temizler, analiz eder, görselleştirir ve raporlar hazırlayarak işletmelerin daha doğru ve veriye dayalı (Data-Driven) kararlar almasına katkı sağlar.
+
+Veri Analistleri; teknoloji şirketleri, bankalar, e-ticaret firmaları, sağlık kuruluşları, üretim şirketleri ve kamu kurumları gibi birçok sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Verileri toplamak ve düzenlemek
+
+• Veri temizleme (Data Cleaning) işlemlerini gerçekleştirmek
+
+• SQL kullanarak verileri sorgulamak
+
+• Excel ve Power BI ile raporlar hazırlamak
+
+• Veri görselleştirme (Data Visualization) yapmak
+
+• İş birimlerinin ihtiyaçlarına yönelik analizler hazırlamak
+
+• Performans göstergelerini (KPI) takip etmek
+
+• Eğilimleri (Trend Analysis) analiz etmek
+
+• Karar destek raporları hazırlamak
+
+• Veri kalitesini (Data Quality) kontrol etmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• Python
+
+• Veri Analizi (Data Analysis)
+
+• Veri Temizleme (Data Cleaning)
+
+• Veri Görselleştirme (Data Visualization)
+
+• İstatistik (Statistics)
+
+• Problem Çözme (Problem Solving)
+
+• Analitik Düşünme (Analytical Thinking)
+
+• Raporlama (Reporting)
+
+• Git
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• Python
+
+• Git
+
+• REST API
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• İş Zekâsı (Business Intelligence)
+
+• Veri Analizi (Data Analysis)
+
+• Finans Analizi (Financial Analytics)
+
+• Pazarlama Analizi (Marketing Analytics)
+
+• Satış Analizi (Sales Analytics)
+
+• Operasyon Analizi (Operations Analytics)
+
+• Raporlama (Reporting)
+
+--------------------------------------------------
+İLGİLİ MESLEKLER
+
+• Veri Analizi Stajyeri (Data Analyst Intern)
+
+• Başlangıç Seviyesi Veri Analisti (Junior Data Analyst)
+
+• Veri Analisti (Data Analyst)
+
+• Kıdemli Veri Analisti (Senior Data Analyst)
+
+• İş Zekâsı Analisti (Business Intelligence Analyst)
+
+• Analitik Uzmanı (Analytics Specialist)
+
+• Veri Bilimci (Data Scientist)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• SQL
+
+• Excel
+
+• Power BI
+
+• Python
+
+• Git
+
+• REST API
+
+--------------------------------------------------
+
+NOTLAR
+
+Veri Analistleri (Data Analysts), verileri doğru analiz edebilmeli, raporlayabilmeli ve elde edilen sonuçları iş birimlerine anlaşılır şekilde sunabilmelidir.
+
+SQL, Excel, Power BI ve Python üzerinde gerçek veri setleriyle çalışmak, dashboard projeleri geliştirmek ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

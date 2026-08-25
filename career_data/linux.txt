@@ -1,0 +1,99 @@
+KONU: Linux
+
+TANIM
+
+Linux, açık kaynak kodlu (Open Source), Unix tabanlı bir işletim sistemi çekirdeğidir.
+
+Linux; sunucular, bulut sistemleri, gömülü sistemler, yazılım geliştirme ortamları ve siber güvenlik alanlarında yaygın olarak kullanılmaktadır.
+
+Kararlılığı, güvenliği ve esnek yapısı sayesinde profesyonel yazılım geliştirme süreçlerinde en çok tercih edilen işletim sistemlerinden biridir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Kernel (Çekirdek), işletim sisteminin donanım ile iletişimini sağlayan temel bileşendir.
+
+Distribution (Dağıtım), Linux çekirdeği üzerine geliştirilen işletim sistemi paketidir.
+
+Ubuntu, Debian, Fedora, CentOS ve Arch Linux en yaygın Linux dağıtımları arasındadır.
+
+Terminal (Shell), komut satırı üzerinden sistemi yönetmeyi sağlar.
+
+Bash, Linux sistemlerinde en yaygın kullanılan komut satırı yorumlayıcılarından biridir.
+
+Dosya sistemi hiyerarşik bir yapıdadır ve tüm dosyalar kök dizin (/) altında bulunur.
+
+Paket yöneticileri yazılım kurulumunu ve güncellemelerini yönetmek için kullanılır.
+
+Dosya ve klasör izinleri kullanıcı, grup ve diğer kullanıcılar için ayrı ayrı yönetilebilir.
+
+SSH (Secure Shell), uzak Linux sunucularına güvenli bağlantı kurmak için kullanılır.
+
+Linux sistemlerinde servisler systemd gibi servis yöneticileri ile kontrol edilir.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Sunucu yönetimi
+
+Bulut sistemleri
+
+DevOps süreçleri
+
+Yazılım geliştirme
+
+Siber güvenlik
+
+Container teknolojileri
+
+Yapay zeka sunucuları
+
+Veri merkezleri
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Arka Uç Geliştiricisi (Backend Developer)
+
+• Bulut Mühendisi (Cloud Engineer)
+
+• DevOps Mühendisi (DevOps Engineer)
+
+• Siber Güvenlik Uzmanı (Cyber Security Specialist)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Veri Bilimci (Data Scientist)
+
+• Sistem Yöneticisi (System Administrator)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Docker
+
+Git
+
+Python
+
+REST API
+
+Azure AI Foundry
+
+SSH
+
+Kubernetes
+
+CI/CD
+
+--------------------------------------------------
+
+NOTLAR
+
+Linux bilgisi özellikle sunucu yönetimi, DevOps, bulut teknolojileri ve yapay zeka projelerinde önemli bir avantaj sağlar.
+
+Komut satırını etkin kullanabilmek profesyonel yazılım geliştirme süreçlerinde temel becerilerden biri olarak kabul edilir.

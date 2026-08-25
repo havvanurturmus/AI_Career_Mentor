@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Old embedding cache files
+*.pkl
+
+# Empty / obsolete database
+career.db
+
+# Backup / duplicate files
+* copy.py
+*_backup.bat
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

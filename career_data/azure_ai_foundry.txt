@@ -1,0 +1,89 @@
+KONU: Azure AI Foundry
+
+TANIM
+
+Azure AI Foundry, Microsoft tarafından geliştirilen yapay zeka uygulamalarını geliştirmek, test etmek ve dağıtmak için kullanılan bulut tabanlı bir AI geliştirme platformudur.
+
+Azure AI Foundry; büyük dil modelleri (LLM), yapay zeka servisleri, RAG uygulamaları ve Agent tabanlı çözümler geliştirmek için merkezi bir çalışma ortamı sunar.
+
+Model yönetimi, prompt geliştirme, değerlendirme, deployment ve izleme süreçlerini tek platform üzerinde birleştirir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Model Catalog, kullanılabilir yapay zeka modellerinin bulunduğu katalogdur.
+
+Prompt Flow, prompt tabanlı AI uygulamalarını geliştirmek ve test etmek için kullanılan araçtır.
+
+Agent, belirli görevleri yerine getirebilen yapay zeka bileşenidir.
+
+Deployment, geliştirilen modelin kullanıma açılması sürecidir.
+
+Inference Endpoint, modellerin API üzerinden kullanılmasını sağlayan erişim noktasıdır.
+
+Azure AI Search, RAG uygulamalarında bilgi araması yapmak için kullanılabilir.
+
+Azure OpenAI Service, OpenAI modellerini Azure altyapısı üzerinde çalıştırmayı sağlar.
+
+Evaluation, model çıktılarının kalite analizinin yapılmasını sağlar.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Yapay zeka uygulamaları geliştirme
+
+RAG sistemleri geliştirme
+
+LLM tabanlı chatbot geliştirme
+
+Kurumsal AI çözümleri
+
+Prompt geliştirme
+
+Model değerlendirme
+
+Model dağıtımı
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+Yapay Zekâ Mühendisi (AI Engineer)
+
+Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+Veri Bilimci (Data Scientist)
+
+Bulut Mühendisi (Cloud Engineer)
+
+Arka Uç Geliştiricisi (Backend Developer)
+
+Tam Yığın Geliştiricisi (Full Stack Developer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Python
+
+Azure OpenAI
+
+Azure AI Search
+
+REST API
+
+Git
+
+Docker
+
+Machine Learning
+
+--------------------------------------------------
+
+NOTLAR
+
+Azure AI Foundry, Microsoft'un kurumsal yapay zeka geliştirme platformlarından biridir.
+
+Platform; model geliştirme, değerlendirme ve dağıtım süreçlerini tek bir ortamda yönetmeyi amaçlar.

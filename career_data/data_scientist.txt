@@ -1,0 +1,141 @@
+KONU: Veri Bilimci (Data Scientist)
+
+TANIM
+
+Veri Bilimci (Data Scientist), büyük veri kümelerini analiz ederek anlamlı bilgiler (Insights) üreten, tahmin modelleri geliştiren ve makine öğrenmesi (Machine Learning) tekniklerini kullanarak veri odaklı çözümler geliştiren uzmandır.
+
+İstatistik, programlama ve yapay zekâ tekniklerini kullanarak işletmelerin daha doğru kararlar almasına katkı sağlar. Veri Bilimcileri; teknoloji şirketleri, finans kuruluşları, sağlık sektörü, e-ticaret, üretim ve kamu kurumları gibi birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Büyük veri kümelerini analiz etmek
+
+• Veri temizleme (Data Cleaning) işlemlerini gerçekleştirmek
+
+• Makine öğrenmesi (Machine Learning) modelleri geliştirmek
+
+• Verileri görselleştirmek (Data Visualization)
+
+• Tahmin modelleri (Predictive Models) oluşturmak
+
+• Özellik mühendisliği (Feature Engineering) yapmak
+
+• Model performansını değerlendirmek
+
+• İş birimlerine veri odaklı öneriler sunmak
+
+• Veri analizi sonuçlarını raporlamak
+
+• Yapay zekâ projelerinde geliştirme ekipleriyle birlikte çalışmak
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Python
+
+• SQL
+
+• Makine Öğrenmesi (Machine Learning)
+
+• Veri Analizi (Data Analysis)
+
+• Veri Temizleme (Data Cleaning)
+
+• İstatistik (Statistics)
+
+• Veri Görselleştirme (Data Visualization)
+
+• Özellik Mühendisliği (Feature Engineering)
+
+• Problem Çözme (Problem Solving)
+
+• Analitik Düşünme (Analytical Thinking)
+
+• Git
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Python
+
+• SQL
+
+• Machine Learning
+
+• Excel
+
+• Power BI
+
+• Git
+
+• Docker
+
+• REST API
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Veri Bilimi (Data Science)
+
+• Makine Öğrenmesi (Machine Learning)
+
+• Yapay Zekâ (Artificial Intelligence)
+
+• Tahminleme (Predictive Analytics)
+
+• İş Zekâsı (Business Intelligence)
+
+• Büyük Veri Analizi (Big Data Analytics)
+
+• Veri Madenciliği (Data Mining)
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Veri Bilimi Stajyeri (Data Science Intern)
+
+• Başlangıç Seviyesi Veri Bilimci (Junior Data Scientist)
+
+• Veri Bilimci (Data Scientist)
+
+• Kıdemli Veri Bilimci (Senior Data Scientist)
+
+• Baş Veri Bilimci (Lead Data Scientist)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Python
+
+• SQL
+
+• Machine Learning
+
+• Excel
+
+• Power BI
+
+• Git
+
+• Docker
+
+• REST API
+
+--------------------------------------------------
+
+NOTLAR
+
+Veri Bilimcileri (Data Scientists), büyük veri kümelerini analiz edebilmeli, istatistiksel yöntemleri uygulayabilmeli ve makine öğrenmesi modelleri geliştirebilmelidir.
+
+Python, SQL ve Machine Learning projeleri geliştirmek, gerçek veri setleri üzerinde çalışmak ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

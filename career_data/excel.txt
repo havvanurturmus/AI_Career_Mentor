@@ -1,0 +1,101 @@
+KONU: Microsoft Excel
+
+TANIM
+
+Microsoft Excel, verileri düzenlemek, analiz etmek, hesaplamalar yapmak ve raporlar oluşturmak için kullanılan elektronik tablo (Spreadsheet) yazılımıdır.
+
+Excel; iş dünyası, finans, veri analizi, muhasebe ve raporlama süreçlerinde en yaygın kullanılan ofis uygulamalarından biridir.
+
+Verileri tablo halinde saklamaya, hesaplamaya ve görselleştirmeye olanak sağlar.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Workbook, bir Excel dosyasını ifade eder.
+
+Worksheet (Sheet), Workbook içerisinde bulunan çalışma sayfasıdır.
+
+Cell (Hücre), satır ve sütunun kesişim noktasıdır.
+
+Formula (Formül), hücrelerde hesaplama yapmak için kullanılır.
+
+Function (Fonksiyon), SUM, IF ve VLOOKUP gibi hazır hesaplama yapılarıdır.
+
+Table, verilerin düzenli şekilde saklanmasını sağlar.
+
+Pivot Table, büyük veri kümelerini özetlemek ve analiz etmek için kullanılır.
+
+Chart (Grafik), verilerin görsel olarak sunulmasını sağlar.
+
+Conditional Formatting, belirli kurallara göre hücrelerin otomatik biçimlendirilmesini sağlar.
+
+Data Validation, hücrelere girilecek verileri sınırlandırmak için kullanılır.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Veri analizi
+
+Raporlama
+
+Finansal analiz
+
+Bütçe yönetimi
+
+Muhasebe
+
+İş zekâsı hazırlıkları
+
+Veri temizleme
+
+Performans takibi
+
+İş süreçleri analizi
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• İş Analisti (Business Analyst)
+
+• Veri Analisti (Data Analyst)
+
+• Veri Bilimci (Data Scientist)
+
+• Finansal Analist (Financial Analyst)
+
+• Proje Yöneticisi (Project Manager)
+
+• Operasyon Uzmanı (Operations Specialist)
+
+• Muhasebeci (Accountant)
+
+• Tedarik Zinciri Analisti (Supply Chain Analyst)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Power BI
+
+SQL
+
+Python
+
+Microsoft Office
+
+CSV
+
+ERP Sistemleri
+
+--------------------------------------------------
+
+NOTLAR
+
+Excel, veri analizi öğrenmeye başlayan kişiler için en önemli araçlardan biridir.
+
+Business Analyst ve Data Analyst pozisyonlarında ileri seviye Excel bilgisi önemli avantaj sağlar.
+
+Pivot Table, gelişmiş filtreleme ve fonksiyon bilgisi profesyonel veri analizinde sık kullanılır.

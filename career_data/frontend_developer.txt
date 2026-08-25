@@ -1,0 +1,141 @@
+KONU: Frontend Geliştirici (Frontend Developer)
+
+TANIM
+
+Frontend Geliştirici (Frontend Developer), web uygulamalarının kullanıcıların doğrudan etkileşim kurduğu arayüzlerini geliştiren yazılım uzmanıdır.
+
+Kullanıcı arayüzlerini (User Interface - UI) tasarlar, geliştirir ve kullanıcı deneyimini (User Experience - UX) iyileştirerek web uygulamalarının farklı cihazlarda hızlı, kullanışlı ve erişilebilir çalışmasını sağlar.
+
+Frontend Geliştiriciler; yazılım şirketleri, e-ticaret firmaları, bankalar, teknoloji girişimleri, eğitim platformları ve birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• HTML, CSS ve JavaScript kullanarak web arayüzleri geliştirmek
+
+• Responsive (Mobil Uyumlu) tasarımlar oluşturmak
+
+• Kullanıcı arayüzlerini (User Interface - UI) geliştirmek
+
+• REST API servislerinden gelen verileri arayüzde göstermek
+
+• Kullanıcı deneyimini (User Experience - UX) iyileştirmek
+
+• Web uygulamalarının performansını optimize etmek
+
+• Tarayıcı uyumluluğunu (Browser Compatibility) sağlamak
+
+• Backend geliştiriciler ile birlikte çalışmak
+
+• Arayüz hatalarını analiz etmek ve düzeltmek
+
+• Yeni frontend teknolojilerini takip ederek projelere uygulamak
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• TypeScript
+
+• React
+
+• Responsive Web Design
+
+• REST API Kullanımı
+
+• Git
+
+• Tarayıcı Geliştirici Araçları (Browser Developer Tools)
+
+• Problem Çözme (Problem Solving)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• TypeScript
+
+• React
+
+• REST API
+
+• Git
+
+• Docker
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Web Uygulamaları (Web Applications)
+
+• E-Ticaret Sistemleri (E-commerce Systems)
+
+• Kurumsal Yazılımlar (Enterprise Applications)
+
+• Eğitim Platformları (E-Learning Platforms)
+
+• Finans Teknolojileri (FinTech)
+
+• Sağlık Teknolojileri (Health Technologies)
+
+• Mobil Uyumlu Web Siteleri (Responsive Websites)
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Frontend Geliştirici Stajyeri (Frontend Developer Intern)
+
+• Başlangıç Seviyesi Frontend Geliştirici (Junior Frontend Developer)
+
+• Frontend Geliştirici (Frontend Developer)
+
+• Kıdemli Frontend Geliştirici (Senior Frontend Developer)
+
+• Frontend Takım Lideri (Frontend Team Lead)
+
+• Frontend Mimarı (Frontend Architect)
+
+• Full Stack Geliştirici (Full Stack Developer)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• TypeScript
+
+• React
+
+• REST API
+
+• Git
+
+• Docker
+
+--------------------------------------------------
+
+NOTLAR
+
+Frontend Geliştiriciler (Frontend Developers), kullanıcıların doğrudan kullandığı web arayüzlerini geliştirir ve kullanıcı deneyiminin yüksek olmasını sağlar.
+
+HTML, CSS, JavaScript ve React üzerinde projeler geliştirmek, REST API kullanan uygulamalar hazırlamak, Git ile proje yönetimini öğrenmek ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

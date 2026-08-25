@@ -1,0 +1,138 @@
+KONU: Siber Güvenlik Uzmanı (Cyber Security Specialist)
+
+TANIM
+
+Siber Güvenlik Uzmanı (Cyber Security Specialist), bilgi sistemlerini, ağ altyapılarını ve dijital verileri siber saldırılara karşı koruyan uzmandır.
+
+Güvenlik açıklarını (Security Vulnerabilities) tespit eder, risk analizleri yapar, güvenlik önlemleri geliştirir ve kurumların bilgi güvenliğini (Information Security) sağlamaya yönelik çözümler üretir.
+
+Siber Güvenlik Uzmanları; teknoloji şirketleri, bankalar, kamu kurumları, savunma sanayi, sağlık kuruluşları ve birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Bilgi güvenliği (Information Security) politikaları oluşturmak
+
+• Güvenlik açıklarını (Vulnerability Assessment) tespit etmek
+
+• Siber saldırıları analiz etmek
+
+• Ağ güvenliğini (Network Security) sağlamak
+
+• Sistem loglarını (Log Analysis) incelemek
+
+• Güvenlik testleri (Security Testing) gerçekleştirmek
+
+• Risk analizi (Risk Assessment) yapmak
+
+• Güvenlik olaylarına (Incident Response) müdahale etmek
+
+• Güvenlik araçlarını yapılandırmak ve yönetmek
+
+• Kullanıcı güvenliği farkındalığını artırmaya yönelik çalışmalar yapmak
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Ağ Güvenliği (Network Security)
+
+• Bilgi Güvenliği (Information Security)
+
+• Linux
+
+• SQL
+
+• Python
+
+• Risk Analizi (Risk Assessment)
+
+• Log Analizi (Log Analysis)
+
+• Güvenlik Testleri (Security Testing)
+
+• Olay Müdahalesi (Incident Response)
+
+• Problem Çözme (Problem Solving)
+
+• Sistem Yönetimi (System Administration)
+
+• Git
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Linux
+
+• Python
+
+• SQL
+
+• Git
+
+• Docker
+
+• REST API
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Ağ Güvenliği (Network Security)
+
+• Bilgi Güvenliği (Information Security)
+
+• Kurumsal Sistemler (Enterprise Systems)
+
+• Bulut Güvenliği (Cloud Security)
+
+• Güvenlik Operasyon Merkezi (Security Operations Center - SOC)
+
+• Olay Müdahalesi (Incident Response)
+
+• Risk Yönetimi (Risk Management)
+
+--------------------------------------------------
+
+
+İLGİLİ MESLEKLER
+
+• Siber Güvenlik Stajyeri (Cyber Security Intern)
+
+• Başlangıç Seviyesi Siber Güvenlik Uzmanı (Junior Cyber Security Specialist)
+
+• Siber Güvenlik Uzmanı (Cyber Security Specialist)
+
+• Kıdemli Siber Güvenlik Uzmanı (Senior Cyber Security Specialist)
+
+• Güvenlik Analisti (Security Analyst)
+
+• Güvenlik Danışmanı (Security Consultant)
+
+• Bilgi Güvenliği Yöneticisi (Information Security Manager)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Linux
+
+• Python
+
+• SQL
+
+• Git
+
+• Docker
+
+• REST API
+
+--------------------------------------------------
+
+NOTLAR
+
+Siber Güvenlik Uzmanları (Cyber Security Specialists), güvenlik açıklarını analiz edebilmeli, ağ sistemlerini koruyabilmeli ve güvenlik olaylarına hızlı şekilde müdahale edebilmelidir.
+
+Linux, Python, SQL ve güvenlik araçları üzerinde gerçek projeler geliştirmek, güncel siber güvenlik tehditlerini takip etmek ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

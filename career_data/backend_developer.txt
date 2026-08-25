@@ -1,0 +1,138 @@
+KONU: Backend Geliştirici (Backend Developer)
+
+TANIM
+
+Backend Geliştirici (Backend Developer), bir yazılım uygulamasının sunucu tarafını (Server Side) geliştiren yazılım uzmanıdır.
+
+Sunucu tarafındaki iş mantığını (Business Logic) geliştirir, veritabanı yönetimini (Database Management) gerçekleştirir, istemci (Client) ile sunucu (Server) arasında veri iletişimini sağlayan REST API servislerini oluşturur ve uygulamanın güvenli, hızlı ve kararlı çalışmasını sağlar.
+
+Backend Geliştiricileri; web uygulamaları, mobil uygulamalar, e-ticaret sistemleri, kurumsal yazılımlar ve bulut tabanlı servisler gibi birçok farklı projede görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Sunucu tarafı (Server Side) uygulamalar geliştirmek
+
+• REST API servisleri geliştirmek
+
+• Veritabanı (Database) tasarlamak ve yönetmek
+
+• İş kurallarını (Business Logic) yazılım içerisinde uygulamak
+
+• Kullanıcı kimlik doğrulama (Authentication) sistemleri geliştirmek
+
+• Kullanıcı yetkilendirme (Authorization) mekanizmaları oluşturmak
+
+• Veritabanı sorgularını (SQL Query) optimize etmek
+
+• Uygulama performansını iyileştirmek
+
+• Güvenlik (Security) önlemleri uygulamak
+
+• Frontend Geliştiricileri (Frontend Developers) ile birlikte çalışmak
+
+• Bulut (Cloud) servisleri ile uygulamaları entegre etmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Python
+
+• REST API
+
+• SQL
+
+• Veritabanı Yönetimi (Database Management)
+
+• Git
+
+• Docker
+
+• HTTP Protokolü (HTTP Protocol)
+
+• JSON
+
+• Kimlik Doğrulama (Authentication)
+
+• Yetkilendirme (Authorization)
+
+• Algoritma Geliştirme (Algorithm Development)
+
+• Problem Çözme (Problem Solving)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Python
+
+• REST API
+
+• SQL
+
+• Git
+
+• Docker
+
+• Azure AI Foundry
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Web Uygulamaları (Web Applications)
+
+• Mobil Uygulamalar (Mobile Applications)
+
+• E-Ticaret Sistemleri (E-commerce Systems)
+
+• Kurumsal Yazılımlar (Enterprise Applications)
+
+• Bulut Tabanlı Uygulamalar (Cloud Applications)
+
+• Finans Teknolojileri (FinTech)
+
+• Sağlık Teknolojileri (Health Technologies)
+
+--------------------------------------------------
+
+
+İLGİLİ MESLEKLER
+
+• Backend Geliştirici Stajyeri (Backend Developer Intern)
+
+• Başlangıç Seviyesi Backend Geliştirici (Junior Backend Developer)
+
+• Backend Geliştirici (Backend Developer)
+
+• Kıdemli Backend Geliştirici (Senior Backend Developer)
+
+• Backend Takım Lideri (Backend Team Lead)
+
+• Yazılım Mimarı (Software Architect)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Python
+
+• REST API
+
+• SQL
+
+• Git
+
+• Docker
+
+• Azure AI Foundry
+
+--------------------------------------------------
+
+NOTLAR
+
+Backend Geliştiricileri (Backend Developers), programlama, veritabanı yönetimi (Database Management) ve API geliştirme konularında güçlü bilgiye sahip olmalıdır.
+
+Gerçek projeler geliştirmek, Git kullanmak ve güçlü bir proje portföyü (Portfolio) oluşturmak kariyer gelişimi açısından önemli avantaj sağlar.

@@ -1,0 +1,137 @@
+KONU: DevOps Mühendisi (DevOps Engineer)
+
+TANIM
+
+DevOps Mühendisi (DevOps Engineer), yazılım geliştirme (Development) ile bilgi teknolojileri operasyonları (Operations) ekipleri arasında köprü görevi gören uzmandır.
+
+Yazılım geliştirme, test, dağıtım (Deployment), izleme (Monitoring) ve bakım süreçlerini otomatikleştirerek uygulamaların daha hızlı, güvenilir ve sürdürülebilir şekilde yayınlanmasını sağlar. DevOps Mühendisleri; teknoloji şirketleri, bulut servis sağlayıcıları, finans, e-ticaret, telekomünikasyon ve kamu kurumları gibi birçok sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• CI/CD (Continuous Integration / Continuous Deployment) süreçlerini oluşturmak
+
+• Yazılım dağıtım (Deployment) süreçlerini otomatikleştirmek
+
+• Sunucu (Server) ve altyapı (Infrastructure) yönetimini yapmak
+
+• Docker ve Kubernetes ortamlarını yönetmek
+
+• Bulut platformlarını (Cloud Platforms) yapılandırmak
+
+• Sistem performansını izlemek (Monitoring)
+
+• Log kayıtlarını analiz etmek
+
+• Güvenlik (Security) ve erişim yönetimini sağlamak
+
+• Yazılım ekipleriyle birlikte çalışarak geliştirme süreçlerini iyileştirmek
+
+• Sistemlerin kesintisiz çalışmasını sağlamak
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Linux
+
+• Docker
+
+• Kubernetes
+
+• Git
+
+• CI/CD
+
+• Cloud Computing
+
+• Bash Script
+
+• Python
+
+• REST API
+
+• Networking (Ağ Teknolojileri)
+
+• Monitoring
+
+• Problem Çözme (Problem Solving)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Docker
+
+• Kubernetes
+
+• Git
+
+• Linux
+
+• Azure AI Foundry
+
+• REST API
+
+• Python
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• DevOps
+
+• Bulut Bilişim (Cloud Computing)
+
+• Sistem Yönetimi (System Administration)
+
+• Altyapı Otomasyonu (Infrastructure Automation)
+
+• CI/CD Süreçleri
+
+• Platform Mühendisliği (Platform Engineering)
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+DevOps Stajyeri (DevOps Intern)
+
+Başlangıç Seviyesi DevOps Mühendisi (Junior DevOps Engineer)
+
+DevOps Mühendisi (DevOps Engineer)
+
+Kıdemli DevOps Mühendisi (Senior DevOps Engineer)
+
+DevOps Takım Lideri (Lead DevOps Engineer)
+
+Bulut Mühendisi (Cloud Engineer)
+
+Site Güvenilirlik Mühendisi (Site Reliability Engineer - SRE)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Docker
+
+• Kubernetes
+
+• Git
+
+• Linux
+
+• Python
+
+• REST API
+
+• Azure AI Foundry
+
+--------------------------------------------------
+
+NOTLAR
+
+DevOps Mühendisleri (DevOps Engineers), yazılım geliştirme ve operasyon süreçlerini otomatikleştirerek ekiplerin daha hızlı ve güvenilir yazılım geliştirmesine katkı sağlar.
+
+Docker, Kubernetes, Git, Linux, Python ve CI/CD araçlarında deneyim kazanmak, bulut platformları üzerinde projeler geliştirmek ve otomasyon senaryoları hazırlamak kariyer gelişimi açısından önemli avantaj sağlar.

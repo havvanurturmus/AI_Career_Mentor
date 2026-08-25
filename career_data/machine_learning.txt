@@ -1,0 +1,97 @@
+KONU: Machine Learning
+
+TANIM
+
+Machine Learning (Makine Öğrenmesi), bilgisayarların açıkça programlanmadan verilerden öğrenmesini ve tahminler yapmasını sağlayan yapay zekâ alt alanıdır.
+
+Machine Learning algoritmaları, büyük veri kümelerindeki örüntüleri (Pattern) analiz ederek geleceğe yönelik tahminler yapabilir veya karar verme süreçlerini otomatikleştirebilir.
+
+Yapay zekâ, veri bilimi ve tahmine dayalı analiz projelerinde en yaygın kullanılan teknolojilerden biridir.
+
+--------------------------------------------------
+
+TEMEL KAVRAMLAR
+
+Dataset, modelin öğrenmesi için kullanılan veri kümesidir.
+
+Feature (Özellik), modelin tahmin yapmak için kullandığı değişkenlerdir.
+
+Label (Etiket), modelin öğrenmeye çalıştığı doğru çıktıdır.
+
+Training (Eğitim), modelin veriler üzerinde öğrenme sürecidir.
+
+Testing (Test), modelin yeni veriler üzerindeki başarısını ölçme aşamasıdır.
+
+Model, öğrenilen örüntüleri kullanarak tahmin yapan yapıdır.
+
+Supervised Learning (Denetimli Öğrenme), etiketli veriler kullanılarak yapılan öğrenme yöntemidir.
+
+Unsupervised Learning (Denetimsiz Öğrenme), etiketsiz verilerde benzerlikleri ve grupları keşfetmeye yönelik öğrenme yöntemidir.
+
+Overfitting, modelin eğitim verisini aşırı öğrenmesi nedeniyle yeni verilerde düşük performans göstermesidir.
+
+Evaluation Metrics (Değerlendirme Metrikleri), model performansını ölçmek için kullanılan yöntemlerdir.
+
+--------------------------------------------------
+
+KULLANIM ALANLARI
+
+Tahmin sistemleri
+
+Öneri sistemleri
+
+Doğal Dil İşleme (NLP)
+
+Bilgisayarlı Görü (Computer Vision)
+
+Dolandırıcılık tespiti
+
+Sağlık analizi
+
+Finansal tahminleme
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Veri Bilimci (Data Scientist)
+
+• Veri Analisti (Data Analyst)
+
+• Araştırma Bilimci (Research Scientist)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+Python
+
+Scikit-learn
+
+TensorFlow
+
+PyTorch
+
+NumPy
+
+Pandas
+
+SQL
+
+Azure AI Foundry
+
+Git
+
+Docker
+
+--------------------------------------------------
+
+NOTLAR
+
+Machine Learning projelerinde güçlü programlama bilgisi, matematik ve istatistik temeli önemli avantaj sağlar.
+
+Machine Learning bilgisi; yapay zekâ, veri bilimi ve akıllı uygulama geliştirme kariyerlerinde temel becerilerden biri olarak kabul edilir.

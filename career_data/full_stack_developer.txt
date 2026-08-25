@@ -1,0 +1,147 @@
+KONU: Full Stack Geliştirici (Full Stack Developer)
+
+TANIM
+
+Full Stack Geliştirici (Full Stack Developer), hem kullanıcı arayüzünü (Frontend) hem de sunucu tarafını (Backend) geliştirebilen yazılım uzmanıdır.
+
+Web uygulamalarının tasarlanması, geliştirilmesi, veritabanı yönetimi, API geliştirme ve sistem entegrasyonu gibi yazılım geliştirme sürecinin tüm aşamalarında görev alabilir.
+
+Full Stack Geliştiriciler; yazılım şirketleri, e-ticaret firmaları, finans kuruluşları, teknoloji girişimleri, sağlık teknolojileri ve birçok farklı sektörde çalışabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Frontend ve Backend uygulamalarını geliştirmek
+
+• Web kullanıcı arayüzlerini (Frontend) tasarlamak
+
+• Sunucu tarafı (Backend) yazılımlarını geliştirmek
+
+• REST API servisleri geliştirmek ve yönetmek
+
+• Veritabanı (Database) tasarlamak ve yönetmek
+
+• Uygulamaların performansını optimize etmek
+
+• Frontend ve Backend sistemlerini entegre etmek
+
+• Yazılım hatalarını analiz etmek ve düzeltmek
+
+• Git ile proje yönetimini gerçekleştirmek
+
+• Yazılım ekipleriyle birlikte çalışarak projeler geliştirmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• Python
+
+• SQL
+
+• REST API
+
+• React
+
+• Git
+
+• Docker
+
+• Problem Çözme (Problem Solving)
+
+• Veritabanı Yönetimi (Database Management)
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• React
+
+• Python
+
+• SQL
+
+• REST API
+
+• Git
+
+• Docker
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Web Uygulamaları (Web Applications)
+
+• E-Ticaret Sistemleri (E-commerce Systems)
+
+• Kurumsal Yazılımlar (Enterprise Applications)
+
+• Finans Teknolojileri (FinTech)
+
+• Sağlık Teknolojileri (Health Technologies)
+
+• Eğitim Platformları (E-Learning Platforms)
+
+• Startup Projeleri (Startup Projects)
+
+--------------------------------------------------
+İLGİLİ MESLEKLER
+
+
+• Full Stack Geliştirici Stajyeri (Full Stack Developer Intern)
+
+• Başlangıç Seviyesi Full Stack Geliştirici (Junior Full Stack Developer)
+
+• Full Stack Geliştirici (Full Stack Developer)
+
+• Kıdemli Full Stack Geliştirici (Senior Full Stack Developer)
+
+• Yazılım Takım Lideri (Software Team Lead)
+
+• Yazılım Mimarı (Software Architect)
+
+• Teknik Lider (Technical Lead)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• HTML
+
+• CSS
+
+• JavaScript
+
+• React
+
+• Python
+
+• SQL
+
+• REST API
+
+• Git
+
+• Docker
+
+--------------------------------------------------
+
+NOTLAR
+
+Full Stack Geliştiriciler (Full Stack Developers), hem Frontend hem de Backend geliştirme süreçlerine hâkim oldukları için yazılım projelerinin tüm aşamalarında görev alabilir.
+
+HTML, CSS, JavaScript, Python, SQL ve REST API konularında güçlü bir temel oluşturmak, gerçek projeler geliştirmek, Git ile proje yönetimini öğrenmek ve kapsamlı bir proje portföyü (Portfolio) hazırlamak kariyer gelişimi açısından önemli avantaj sağlar.

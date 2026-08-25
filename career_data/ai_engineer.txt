@@ -1,0 +1,149 @@
+KONU: Yapay Zekâ Mühendisi (AI Engineer)
+
+TANIM
+
+Yapay Zekâ Mühendisi (AI Engineer), makine öğrenmesi (Machine Learning), derin öğrenme (Deep Learning) ve büyük dil modelleri (Large Language Models - LLM) kullanarak akıllı yazılım sistemleri geliştiren yazılım uzmanıdır.
+
+Verilerden öğrenebilen, tahmin yapabilen ve karar verebilen yapay zekâ çözümlerini tasarlar, geliştirir, test eder ve gerçek sistemlere entegre eder.
+
+Yapay Zekâ Mühendisleri; sağlık, finans, e-ticaret, eğitim, üretim, otomotiv ve savunma sanayi gibi birçok farklı sektörde görev alabilir.
+
+--------------------------------------------------
+
+GÖREV VE SORUMLULUKLAR
+
+• Yapay zekâ (Artificial Intelligence) tabanlı uygulamalar geliştirmek
+
+• Makine öğrenmesi (Machine Learning) modelleri geliştirmek
+
+• Derin öğrenme (Deep Learning) modelleri oluşturmak
+
+• Büyük veri kümelerini (Datasets) hazırlamak ve analiz etmek
+
+• Veri temizleme (Data Cleaning) işlemleri gerçekleştirmek
+
+• Özellik mühendisliği (Feature Engineering) uygulamak
+
+• Model performansını değerlendirmek ve iyileştirmek
+
+• Yapay zekâ modellerini gerçek uygulamalara entegre etmek
+
+• REST API servisleri geliştirerek modelleri diğer sistemlerle haberleştirmek
+
+• Yazılım ekipleriyle birlikte yapay zekâ projeleri geliştirmek
+
+--------------------------------------------------
+
+GEREKLİ TEKNİK BECERİLER
+
+• Python
+
+• Makine Öğrenmesi (Machine Learning)
+
+• Derin Öğrenme (Deep Learning)
+
+• Büyük Dil Modelleri (Large Language Models - LLM)
+
+• Doğal Dil İşleme (Natural Language Processing - NLP)
+
+• Bilgisayarlı Görü (Computer Vision)
+
+• Veri Analizi (Data Analysis)
+
+• Özellik Mühendisliği (Feature Engineering)
+
+• Model Değerlendirme (Model Evaluation)
+
+• SQL
+
+• Git
+
+• Docker
+
+--------------------------------------------------
+
+KULLANILAN TEKNOLOJİLER
+
+• Python
+
+• Machine Learning
+
+• TensorFlow
+
+• PyTorch
+
+• SQL
+
+• Git
+
+• Docker
+
+• REST API
+
+• Azure AI Foundry
+
+--------------------------------------------------
+
+ÇALIŞMA ALANLARI
+
+• Yapay Zekâ Uygulamaları (Artificial Intelligence Applications)
+
+• Makine Öğrenmesi Sistemleri (Machine Learning Systems)
+
+• Doğal Dil İşleme (Natural Language Processing)
+
+• Bilgisayarlı Görü (Computer Vision)
+
+• Öneri Sistemleri (Recommendation Systems)
+
+• Veri Bilimi Projeleri (Data Science Projects)
+
+• Akıllı Otomasyon Sistemleri (Intelligent Automation)
+
+--------------------------------------------------
+
+İLGİLİ MESLEKLER
+
+• Yapay Zekâ Mühendisi Stajyeri (AI Engineer Intern)
+
+• Başlangıç Seviyesi Yapay Zekâ Mühendisi (Junior AI Engineer)
+
+• Yapay Zekâ Mühendisi (AI Engineer)
+
+• Kıdemli Yapay Zekâ Mühendisi (Senior AI Engineer)
+
+• Makine Öğrenmesi Mühendisi (Machine Learning Engineer)
+
+• Yapay Zekâ Takım Lideri (AI Team Lead)
+
+• Yapay Zekâ Mimarı (AI Architect)
+
+--------------------------------------------------
+
+İLGİLİ TEKNOLOJİLER
+
+• Python
+
+• Machine Learning
+
+• TensorFlow
+
+• PyTorch
+
+• SQL
+
+• Git
+
+• Docker
+
+• REST API
+
+• Azure AI Foundry
+
+--------------------------------------------------
+
+NOTLAR
+
+Yapay Zekâ Mühendisleri (AI Engineers), programlama, veri analizi (Data Analysis), makine öğrenmesi (Machine Learning) ve model geliştirme konularında güçlü bilgiye sahip olmalıdır.
+
+Gerçek projeler geliştirmek, Git kullanmak, güçlü bir proje portföyü (Portfolio) oluşturmak ve sürekli yeni yapay zekâ teknolojilerini takip etmek kariyer gelişimi açısından önemli avantaj sağlar.
