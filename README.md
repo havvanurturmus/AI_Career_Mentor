@@ -198,7 +198,6 @@ AI_Career_Mentor/
 
 ## 📜 Lisans & Teşekkür
 
-Bu proje **Microsoft Internship** programı kapsamında geliştirilmiştir. Sağlanan araçlar ve altyapı desteği için Microsoft Azure AI Foundry ekibine teşekkür ederim.
+Bu proje **Microsoft AI Innovators Internship Program** kapsamında geliştirilmiştir. 
 
 **Geliştirici:** Havva Nur Turmuş  
-**GitHub:** [github.com/havvanurturmus/AI_Career_Mentor](https://github.com/havvanurturmus/AI_Career_Mentor)
