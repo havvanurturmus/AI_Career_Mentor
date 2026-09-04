@@ -52,16 +52,16 @@ def clean_value(value):
         if not values:
             return MISSING_VALUE
 
-        return "<br>".join(values)
+        # Alt satıra geçmek (br) yerine maddeleri virgülle yan yana diziyoruz.
+        return ", ".join(values)
 
     value = str(value).strip()
 
     if not value:
        return MISSING_VALUE
 
-    # Markdown tablosunu bozmaması için
-    # satır sonlarını <br> ile göster.
-    value = re.sub(r"\r\n|\r|\n", "<br>", value)
+    # Markdown tablosunu bozmaması için satır sonlarını boşluk ile değiştiriyoruz.
+    value = re.sub(r"\r\n|\r|\n", " ", value)
 
     return value
 

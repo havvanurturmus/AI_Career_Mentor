@@ -1,3 +1,8 @@
+from rich.console import Console
+from rich.markdown import Markdown
+
+console = Console()
+
 from colorama import Fore, Style, init as colorama_init
 
 from classifier import detect_question_type
@@ -289,10 +294,8 @@ def main():
             print(Fore.GREEN + "                         CEVAP")
             print(Fore.CYAN + "=" * 60)
 
-            print(
-                Fore.WHITE
-                + response
-            )
+            clean_response = response.replace("<br>", "\n")
+            console.print(Markdown(clean_response))
 
             print(
                 Fore.CYAN
@@ -322,10 +325,8 @@ def main():
             question_type=question_type
         )
 
-        print(
-            Fore.WHITE
-            + response
-        )
+        clean_response = response.replace("<br>", "\n")
+        console.print(Markdown(clean_response))
 
         print(
             Fore.CYAN
